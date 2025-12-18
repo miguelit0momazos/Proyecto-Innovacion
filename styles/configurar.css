@@ -1,0 +1,162 @@
+body {
+    background-color: #f7f7f7;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  /* Header */
+  header {
+    background: linear-gradient(90deg, #b4000f, #d32f2f);
+    color: white;
+    padding: 15px 30px;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  header h4 {
+    margin: 0;
+    font-weight: 600;
+  }
+  
+  header button {
+    border-radius: 8px;
+  }
+  
+  /* Nav tabs */
+  .nav-tabs .nav-link.active {
+    background: linear-gradient(90deg, #b4000f, #d32f2f);
+    color: white;
+    border: none;
+    font-weight: 600;
+    border-radius: 8px 8px 0 0;
+  }
+  
+  .nav-tabs .nav-link {
+    color: #b4000f;
+    border: none;
+    font-weight: 500;
+    border-radius: 8px 8px 0 0;
+  }
+  
+  .nav-tabs .nav-link:hover {
+    color: #d32f2f;
+  }
+  
+  /* Cards */
+  .card {
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    background-color: #fff;
+    transition: transform 0.2s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-3px);
+  }
+  
+  .card h5 {
+    color: #b4000f;
+    font-weight: 600;
+  }
+  
+  /* Botones */
+  .btn-primary {
+    background: linear-gradient(90deg, #b4000f, #d32f2f);
+    border: none;
+    font-weight: 600;
+  }
+  
+  .btn-primary:hover {
+    background: linear-gradient(90deg, #d32f2f, #b4000f);
+  }
+  
+  /* Tablas */
+  .table thead {
+    background: linear-gradient(90deg, #b4000f, #d32f2f);
+    color: white;
+  }
+  
+  .table td,
+  .table th {
+    vertical-align: middle;
+  }
+  
+  /* Badges */
+  .badge-Activo {
+    background-color: #2e7d32;
+  }
+  
+  .badge-Inactivo {
+    background-color: #9e9e9e;
+  }
+  
+  /* Inputs */
+  input,
+  select {
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+  }
+  
+  /* Mensaje temporal */
+  .mensaje-temporal {
+    transition: opacity 0.5s ease;
+  } 
+
+/* ===== Estilos modernos para pestaña Parámetros ===== */
+#parametros .card-parametro {
+  border-radius: 1rem;
+  transition: all 0.3s ease;
+  background-color: #fff;
+}
+
+#parametros .card-parametro:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+#parametros .card-body {
+  padding: 1.8rem 1.3rem;
+}
+
+#parametros .card-parametro .icono {
+  font-size: 1.8rem;
+}
+
+#parametros select,
+#parametros input {
+  border-radius: 0.6rem;
+  text-align: center;
+  box-shadow: none;
+  font-size: 0.95rem;
+}
+
+#parametros select:focus,
+#parametros input:focus {
+  border-color: #dc3545;
+  box-shadow: 0 0 0 0.15rem rgba(220, 53, 69, 0.2);
+}
+
+#parametros .btn-danger {
+  border-radius: 0.7rem;
+  padding: 0.6rem 1.4rem;
+  box-shadow: 0 3px 10px rgba(220, 53, 69, 0.25);
+  transition: 0.3s;
+}
+
+#parametros .btn-danger:hover {
+  background-color: #bb2d3b;
+  transform: translateY(-2px);
+}
+
+#parametros h6 {
+  font-size: 1rem;
+}
+
+#parametros small {
+  font-size: 0.8rem;
+}
+
+
+
+  

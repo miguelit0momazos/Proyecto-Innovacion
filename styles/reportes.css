@@ -1,0 +1,130 @@
+body {
+  background-color: #f7f7f7;
+  font-family: "Poppins", sans-serif;
+}
+
+header {
+  background-color: #b4000f;
+  color: white;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+.logo-ie {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+  margin-right: 12px;
+  border-radius: 50%;
+  background: white;
+  padding: 5px;
+}
+
+/* --- Sidebar --- */
+.sidebar {
+  background-color: #ffffff;
+  height: 100vh;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+  padding-top: 20px;
+}
+
+.btn-volver {
+  background-color: #fafafa;
+  color: #b4000f;
+  width: 100%;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+}
+
+.btn-volver:hover {
+  background-color: #eee;
+  color: #87000c;
+}
+
+/* --- Cards de resumen --- */
+.card-summary {
+  background-color: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: all 0.2s ease-in-out;
+}
+
+.card-summary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card-summary h6 {
+  color: #b4000f;
+  font-weight: 600;
+}
+
+/* --- Tablas --- */
+.table thead {
+  background-color: #b4000f;
+  color: white;
+}
+
+/* --- Área de gráfico --- */
+.graph-placeholder {
+  background-color: #ececec;
+  height: 220px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* --- Texto verde del total --- */
+.total-estudiantes {
+  color: #007b00;
+  font-weight: 700;
+}
+
+.sidebar {
+  background: linear-gradient(180deg, #ffffff 0%, #f8f8f8 100%);
+  height: 100vh;
+  border-right: 1px solid #ddd;
+}
+
+.btn-option {
+  background-color: #fff;
+  border: 1px solid #e4e4e4;
+  border-radius: 8px;
+  color: #333;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+  padding: 10px 12px;
+}
+
+.btn-option:hover {
+  background-color: #b4000f;
+  color: #fff;
+  transform: translateX(4px);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.btn-option.active {
+  background-color: #b4000f;
+  color: #fff;
+  border-color: #a1000d;
+}
+
+.btn-volver {
+  background-color: #f7f7f7;
+  color: #b4000f;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  transition: 0.2s ease;
+}
+
+.btn-volver:hover {
+  background-color: #e5e5e5;
+  color: #7a000a;
+  transform: scale(1.03);
+}

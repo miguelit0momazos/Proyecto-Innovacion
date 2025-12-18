@@ -1,0 +1,201 @@
+/* ======== ESTILO GENERAL ======== */
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #f9f9f9, #e6e6e6);
+    margin: 0;
+    color: #333;
+  }
+  
+  /* ======== ENCABEZADO ======== */
+  header {
+    background: linear-gradient(90deg, #d90429, #a0001c);
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  
+  header .fs-5 {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+  
+  header .dropdown button {
+    background-color: #fff;
+    color: #d90429;
+    font-weight: 500;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+  }
+  
+  header .dropdown button:hover {
+    background-color: #f8f8f8;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* ======== SIDEBAR ======== */
+  .sidebar {
+    background: linear-gradient(180deg, #ffffff, #f6f6f6);
+    height: 100vh;
+    border-right: 2px solid #eee;
+    box-shadow: 4px 0 10px rgba(0, 0, 0, 0.05);
+    padding-top: 30px;
+  }
+  
+  .sidebar h5 {
+    color: #a0001c;
+    font-weight: 600;
+    margin-bottom: 20px;
+  }
+  
+  .sidebar ul {
+    padding-left: 0;
+  }
+  
+  .sidebar ul li {
+    margin-bottom: 12px;
+  }
+  
+  .sidebar a {
+    display: block;
+    padding: 10px 15px;
+    background: #fff;
+    border-radius: 8px;
+    color: #333;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-weight: 500;
+  }
+  
+  .sidebar a:hover {
+    background-color: #d90429;
+    color: #fff;
+    transform: translateX(5px);
+  }
+  
+  .sidebar .btn-success {
+    border-radius: 8px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+  
+  /* ======== CONTENIDO PRINCIPAL ======== */
+  main {
+    background-color: #fafafa;
+    min-height: 100vh;
+    border-radius: 12px 0 0 0;
+  }
+  
+  /* ======== CARDS RESUMEN ======== */
+  .card-summary {
+    background: #fff;
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+  }
+  
+  .card-summary:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  }
+  
+  .card-summary h6 {
+    color: #a0001c;
+    font-weight: 600;
+  }
+  
+  .card-summary p {
+    font-size: 2rem;
+    color: #333;
+    font-weight: 700;
+  }
+  
+  /* ======== FORMULARIO DE BÚSQUEDA ======== */
+  .card-summary form {
+    text-align: left;
+  }
+  
+  .card-summary form .form-label {
+    color: #a0001c;
+    font-weight: 600;
+  }
+  
+  .card-summary form .btn {
+    padding: 10px;
+    font-weight: 600;
+    border-radius: 8px;
+  }
+  
+
+  .card-summary input,
+  .card-summary button,
+  .card-summary select {
+    border-radius: 8px;
+  }
+  
+  .card-summary button {
+    background-color: #d90429;
+    border: none;
+    font-weight: 600;
+  }
+  
+  .card-summary button:hover {
+    background-color: #a0001c;
+  }
+  
+  /* ======== TABLA ======== */
+  .table {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  }
+  
+  .table thead {
+    background: linear-gradient(90deg, #d90429, #a0001c);
+    color: #fff;
+  }
+  
+  .table th, .table td {
+    text-align: center;
+    vertical-align: middle;
+    padding: 12px;
+  }
+  
+  .table tbody tr:hover {
+    background-color: #f9ecee;
+    transition: 0.3s;
+  }
+  
+  /* ======== ESTADOS ======== */
+  .estado-tarde {
+    color: #f1c40f;
+    font-weight: 700;
+  }
+  
+  .estado-falta {
+    color: #e74c3c;
+    font-weight: 700;
+  }
+  
+  .estado-retirado {
+    color: #3498db;
+    font-weight: 700;
+  }
+  
+  /* ======== RESPONSIVE ======== */
+  @media (max-width: 768px) {
+    .sidebar {
+      height: auto;
+      border-right: none;
+      box-shadow: none;
+    }
+    .card-summary {
+      margin-bottom: 15px;
+    }
+  }
+  

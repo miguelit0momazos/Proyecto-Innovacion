@@ -1,0 +1,255 @@
+/* ==== ESTILOS GENERALES ==== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #dddddd 0%, #d8d5d5 100%);
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* ==== EFECTO DE LUCES SUAVES EN EL FONDO ==== */
+body::before,
+body::after {
+  content: "";
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  filter: blur(90px);
+  z-index: -1;
+  pointer-events: none;
+}
+
+body::before {
+  background: radial-gradient(circle, rgba(255,255,255,0.5) 0%, rgba(255,255,255,0) 70%);
+  top: -150px;
+  left: -150px;
+  animation: moveLight1 12s infinite alternate ease-in-out;
+}
+
+body::after {
+  background: radial-gradient(circle, rgba(242,7,27,0.35) 0%, rgba(242,7,27,0) 70%);
+  bottom: -150px;
+  right: -150px;
+  animation: moveLight2 14s infinite alternate ease-in-out;
+}
+
+@keyframes moveLight1 {
+  from { transform: translate(0,0); }
+  to { transform: translate(80px, 120px); }
+}
+
+@keyframes moveLight2 {
+  from { transform: translate(0,0); }
+  to { transform: translate(-80px, -120px); }
+}
+
+/* ==== CONTENEDOR PRINCIPAL ==== */
+/* ==== CONTENEDOR PRINCIPAL (ANIMACIÓN WOW) ==== */
+.login-container {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 
+      0px 15px 35px rgba(0, 0, 0, 0.35),
+      0 0 35px rgba(242, 7, 27, 0.15);
+  width: 380px;
+  padding: 40px 35px;
+  text-align: center;
+
+  /* Animación inicial fuerte */
+  opacity: 0;
+  transform: translateY(40px) scale(0.85);
+  animation: loginImpact 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes loginImpact {
+  0% {
+      opacity: 0;
+      transform: translateY(40px) scale(0.85);
+      filter: blur(6px);
+  }
+  60% {
+      opacity: 1;
+      transform: translateY(-8px) scale(1.02);
+      filter: blur(0px);
+  }
+  100% {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+  }
+}
+
+
+@keyframes showLogin {
+  0% { opacity: 0; transform: translateY(25px) scale(0.97); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* ==== LOGO ==== */
+.logo {
+  width: 300px;
+  height: 200px;
+  object-fit: contain;
+  margin-bottom: -30px;
+}
+
+.school-name {
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 10px;
+  color: #333;   /* Puedes ajustar el color */
+  letter-spacing: 1px;
+}
+
+
+/* ==== TÍTULO ==== */
+h2 {
+  color: #BF0404;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+/* ==== INPUTS ==== */
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 15px;
+  transition: all 0.15s ease;
+}
+
+input:focus,
+select:focus {
+  border-color: #F2071B;
+  box-shadow: 0 0 12px rgba(242, 7, 27, 0.35);
+  transform: scale(1.02);
+  outline: none;
+}
+
+/* ==== BOTONES ==== */
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: all 0.2s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Animación elegante al hover (barrita de luz) */
+button::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255,255,255,0.2);
+  transform: skewX(-20deg);
+  transition: 0.4s;
+}
+
+button:hover::after {
+  left: 100%;
+}
+
+/* Botón de inicio */
+button[type="submit"] {
+  background-color: #F2071B;
+}
+
+button[type="submit"]:hover {
+  background-color: #C40618;
+}
+
+/* Botón de registro */
+.register-btn {
+  background-color: #4CAF50;
+}
+
+.register-btn:hover {
+  background-color: #3e8e41;
+}
+
+/* ==== MODAL ==== */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+}
+
+/* ==== ANIMACIÓN DEL MODAL ==== */
+.modal-content {
+  background: white;
+  margin: 6% auto;
+  padding: 30px;
+  border-radius: 15px;
+  width: 380px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  text-align: left;
+  transform: scale(0.85);
+  opacity: 0;
+  animation: modalPop 0.35s ease forwards;
+}
+
+@keyframes modalPop {
+  0% { transform: scale(0.85); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* Cierre modal */
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 26px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.close:hover {
+  color: #000;
+}
+
+/* ==== TÍTULO MODAL ==== */
+.modal h3 {
+  color: #F2071B;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ==== ETIQUETAS ==== */
+label {
+  display: block;
+  font-size: 14px;
+  color: #333;
+  margin-top: 10px;
+}
+
+/* ==== RESPONSIVE ==== */
+@media (max-width: 450px) {
+  .login-container,
+  .modal-content {
+      width: 90%;
+      padding: 25px;
+  }
+  .logo {
+      width: 80px;
+      height: 80px;
+  }
+}

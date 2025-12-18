@@ -1,0 +1,173 @@
+/* 🔴 Fondo y tipografía */
+body {
+    background: #f7f7f7;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Header con degradado rojo */
+header {
+    background: linear-gradient(90deg, #b4000f, #d32f2f);
+    color: white;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+header .title {
+    font-weight: 600;
+    font-size: 1.3rem;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: #fff;
+    height: 100vh;
+    padding: 25px 15px;
+    box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar h5 {
+    color: #b4000f;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.sidebar a {
+    display: block;
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.sidebar a:hover {
+    background-color: rgba(180, 0, 15, 0.1);
+    transform: translateX(3px);
+}
+
+.sidebar a.active {
+    background-color: #b4000f;
+    color: white;
+    font-weight: 600;
+}
+
+/* Tarjetas */
+.export-card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease;
+}
+
+.export-card:hover {
+    transform: translateY(-3px);
+}
+
+/* Botones exportación */
+.btn-export {
+    border: none;
+    border-radius: 10px;
+    padding: 12px 25px;
+    font-weight: 600;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.btn-export:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn-export-pdf {
+    background: #c62828;
+}
+
+.btn-export-excel {
+    background: #2e7d32;
+}
+
+.btn-export-csv {
+    background: #1565c0;
+}
+
+/* Tabla */
+.table thead {
+    background: linear-gradient(90deg, #b4000f, #d32f2f);
+    color: white;
+}
+
+/* -------------------------------------------------------- */
+/* 💡 ESTILOS DE ASISTENCIA VÍVIDOS (SOLO LETRA) */
+/* -------------------------------------------------------- */
+
+/* Asegura que el color de texto de la tabla sea estándar por defecto */
+/* Asegura que el color de texto de la tabla sea estándar por defecto */
+#tabladatos td {
+    color: #333; 
+    font-weight: 500; 
+}
+
+/* Estado Presente (P) - Verde Brillante */
+.estado-P { 
+    color: #43a047 !important; /* Verde vivo forzado */
+    font-weight: 700 !important; /* Más grueso para destacar forzado */
+}
+
+/* Estado Tardanza (T) - Naranja Brillante */
+.estado-T { 
+    color: #ff9800 !important; /* Naranja brillante forzado */
+    font-weight: 700 !important; 
+}
+
+/* Estado Inasistencia (I) - Rojo Brillante */
+.estado-I { 
+    color: #e53935 !important; /* Rojo brillante forzado */
+    font-weight: 700 !important; 
+}
+
+/* Estado Feriado (F) - Gris Azulado */
+.estado-F { 
+    color: #78909c !important; /* Gris azulado forzado */
+    font-weight: 700 !important; 
+}
+
+/* -------------------------------------------------------- */
+/* LEYENDA (Íconos actualizados para coincidir con los colores vivos) */
+/* -------------------------------------------------------- */
+
+.leyenda-asistencia {
+    font-size: 0.9rem;
+    color: #555;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    padding: 10px 15px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.leyenda-asistencia span {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.leyenda-asistencia .icono {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border-radius: 3px;
+    margin-right: 6px;
+    vertical-align: middle;
+}
+
+/* Iconos de Leyenda con colores vivos */
+.icono-p { background-color: #43a047; }
+.icono-t { background-color: #ff9800; }
+.icono-i { background-color: #e53935; }
+.icono-f { background-color: #78909c; }
+
+main {
+    padding: 40px;
+}

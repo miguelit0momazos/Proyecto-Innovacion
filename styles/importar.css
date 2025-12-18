@@ -1,0 +1,76 @@
+/* CONTENEDOR GENERAL */
+.main-container {
+    padding: 40px 15px;
+}
+
+/* TÍTULO */
+.page-title-container {
+    margin-bottom: 25px;
+    animation: fadeUp 0.8s ease;
+}
+
+.page-title-container h2 {
+    color: #b30505 !important; /* Rojo institucional */
+}
+
+/* TARJETA DE IMPORTACIÓN */
+.import-section {
+    animation: fadeUp 1s ease;
+    border-top: 4px solid #b30505; /* detalle elegante */
+}
+
+/* SUBTÍTULOS */
+.import-section h4 {
+    color: #8f0a0a !important; /* Rojo oscuro */
+}
+
+/* ÁREA DE SUBIDA */
+.upload-area {
+    background: #fff5f5; /* Fondo suave rosado */
+    border-style: dashed !important;
+    border-color: #f44242;
+    transition: 0.3s;
+}
+
+.upload-area:hover {
+    background: #ffc8c8; /* Suave y agradable */
+    border-color: #b30505;
+    transform: scale(1.03);
+}
+
+/* BOTÓN DE IMPORTAR */
+button.btn-primary {
+    background: linear-gradient(90deg, #b30505, #f2071b);
+    border: none;
+}
+
+button.btn-primary:hover {
+    opacity: 0.9;
+}
+
+/* TABLA */
+.table thead {
+    background: #b30505 !important;
+    color: white;
+}
+
+.table tbody tr:hover {
+    background: #fff0f0;
+}
+
+/* ANIMACIONES */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(90deg, #b30505, #f2071b);
+}

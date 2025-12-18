@@ -1,0 +1,35 @@
+/* ---------- HEADER GRADIENTE ---------- */
+.header {
+    background: linear-gradient(90deg, #b30505, #f2071b);
+}
+
+/* ---------- TARJETAS RESUMEN ---------- */
+.info-card {
+    border-radius: 12px;
+    transition: 0.25s;
+}
+
+.info-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* ---------- TABLA ---------- */
+table th {
+    font-size: 14px;
+}
+
+table td {
+    font-size: 15px;
+    vertical-align: middle !important;
+}
+
+/* ---------- ANIMACIÓN ---------- */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-up {
+    animation: fadeUp .6s ease;
+}

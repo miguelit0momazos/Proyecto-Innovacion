@@ -1,0 +1,223 @@
+/* 🔴 Fondo y tipografía */
+body {
+  background-color: #f7f7f7;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(90deg, #b30505, #f2071b);
+  color: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.main-container {
+  padding: 60px 15px;
+  background: linear-gradient(135deg, #fafafa 0%, #e6e6e6 100%);
+}
+
+
+/* TARJETAS */
+.card-circle {
+  background: white;
+  border-radius: 20px;
+  /* Para centrar la card dentro del col, usamos max-width y display:block con margin: auto */
+  max-width: 260px; /* Usamos max-width para que la tarjeta sea responsiva dentro de su columna */
+  width: 100%; /* Asegura que tome el ancho máximo disponible */
+  height: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  
+  /* ✅ MANTENIDA: margin: 0; para evitar que el margin estático interfiera */
+  margin: 0 auto; /* Centra la tarjeta horizontalmente dentro de la columna Bootstrap */
+  
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+  border: 2px solid #ddd;
+  transition: all 0.4s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.card-circle::before {
+  content: "";
+  position: absolute;
+  width: 120%;
+  height: 120%;
+  background: radial-gradient(circle at top left, rgba(242, 7, 27, 0.15), transparent 70%);
+  transform: scale(0);
+  transition: transform 0.4s ease;
+  z-index: 0;
+}
+
+.card-circle:hover::before {
+  transform: scale(1);
+}
+
+.card-circle:hover {
+  transform: translateY(-8px);
+  border-color: #f2071b;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.15);
+}
+
+.card-circle i {
+  font-size: 65px;
+  color: #c80404;
+  margin-bottom: 15px;
+  z-index: 1;
+  transition: color 0.3s;
+}
+
+.card-circle:hover i {
+  color: #f2071b;
+}
+
+.card-circle h3 {
+  font-size: 19px;
+  color: #444;
+  margin: 0;
+  text-align: center;
+  line-height: 1.3;
+  font-weight: 600;
+  z-index: 1;
+}
+
+/* USUARIO */
+.user-info {
+  font-size: 0.9rem;
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 6px 10px;
+  border-radius: 5px;
+  margin-left: 10px;
+}
+
+.role-badge {
+  padding: 3px 8px;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  margin-left: 5px;
+}
+
+.badge-admin {
+  background-color: #dc3545;
+  color: white;
+}
+
+.badge-user {
+  background-color: #6c757d;
+  color: white;
+}
+
+.badge-aux {
+  background-color: #0d6efd;
+  color: white;
+}
+
+/* ANIMACIÓN DE ENTRADA */
+@keyframes zoomIn {
+  from { transform: scale(0.85); }
+  to { transform: scale(1); }
+}
+
+.contenedor-animado {
+  animation:
+    fadeIn 1.2s cubic-bezier(0.2, 1.5, 0.4, 1),
+    slideUp 1.2s cubic-bezier(0.2, 1.5, 0.4, 1),
+    zoomIn 1.2s ease-out;
+}
+
+
+.fade-up {
+  animation: fadeUp 0.8s ease forwards;
+}
+
+.fade-delay-1 {
+  animation-delay: 0.1s;
+}
+
+.fade-delay-2 {
+  animation-delay: 0.2s;
+}
+
+.fade-delay-3 {
+  animation-delay: 0.3s;
+}
+
+.fade-delay-4 {
+  animation-delay: 0.4s;
+}
+
+.fade-delay-5 {
+  animation-delay: 0.5s;
+}
+
+.fade-delay-6 {
+  animation-delay: 0.6s;
+}
+
+/* --- ESTILOS DE ALERTA DE RIESGO --- */
+
+/* Definición del borde pulsante */
+@keyframes pulse-border {
+  0% {
+      box-shadow: 0 0 0 0 rgba(242, 7, 27, 0.5); /* Sombra inicial transparente */
+  }
+  70% {
+      box-shadow: 0 0 0 10px rgba(242, 7, 27, 0); /* Expansión de la sombra */
+  }
+  100% {
+      box-shadow: 0 0 0 0 rgba(242, 7, 27, 0); /* Vuelta a la transparencia */
+  }
+}
+
+/* Aplicar el estilo de alerta a la tarjeta */
+.card-alert-active {
+  border-color: #f2071b !important; /* Borde rojo fijo */
+  animation: pulse-border 2s infinite; /* Aplicar la animación */
+}
+
+.card-alert-active i {
+  color: #f2071b !important; /* Ícono siempre rojo en alerta */
+}
+
+/* Estilo del badge de alerta (opcional) */
+.pulse-badge {
+  font-size: 0.8rem;
+  padding: 5px 10px;
+  z-index: 10;
+  animation: pulse-scale 1.5s infinite; /* Animación para el badge */
+}
+
+@keyframes pulse-scale {
+  0% { transform: scale(0.9); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(0.9); }
+}
+
+.frase-container {
+  max-width: 90%;
+  background: #f8f9fa;
+  border-left: 5px solid #0d6efd;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  text-align: center;
+  line-height: 1.5;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Para que NO se apiñe */
+.frase-container small {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
